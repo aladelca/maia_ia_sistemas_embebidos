@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+
+# Local operating-system and interpreter artifacts
+.DS_Store
+**/.DS_Store
+.Rhistory
+**/.Rhistory
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Raw recordings and generated sample payloads
+data/**/*.wav
+data/**/*.m4a
+data/**/*.csv
+data_preparada/audio/**/*.wav
+data_preparada/acelerometro/**/*.csv
+data_preparada_audio_m4a/audio/**/*.wav
+data_preparada_audio_m4a/fuentes_wav/**/*.wav
