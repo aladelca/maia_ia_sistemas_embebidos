@@ -1,0 +1,354 @@
+{
+  "configuration": {
+    "input_dir": "data",
+    "output_dir": "data_preparada",
+    "segment_duration_seconds": 5.0,
+    "segments_per_song": "all",
+    "random_seed": 42,
+    "sampling_strategy": "random_non_overlapping",
+    "test_fraction": 0.2,
+    "audio_sample_rate_hz": 44100,
+    "motion_sample_rate_hz": 100,
+    "valid_dt_min_seconds": 0.005,
+    "valid_dt_max_seconds": 0.03
+  },
+  "sources": [
+    {
+      "source_id": "reggaeton_dakiti",
+      "genre": "reggaeton",
+      "audio_duration_seconds": 213.925458,
+      "motion_final_timestamp_seconds": 195.22,
+      "motion_raw_rows": 19565,
+      "motion_nominal_rate_hz": 100.0,
+      "valid_intervals_seconds": [
+        [
+          0.0,
+          5.333
+        ],
+        [
+          5.336,
+          20.055
+        ],
+        [
+          24.058,
+          32.198
+        ],
+        [
+          36.2,
+          55.717
+        ],
+        [
+          68.091,
+          77.147
+        ],
+        [
+          81.152,
+          86.79
+        ],
+        [
+          90.793,
+          107.638
+        ],
+        [
+          115.643,
+          126.652
+        ],
+        [
+          126.656,
+          143.196
+        ],
+        [
+          151.198,
+          157.048
+        ],
+        [
+          160.662,
+          173.203
+        ]
+      ],
+      "generated_segments": 20,
+      "training_segments": 16,
+      "testing_segments": 4
+    },
+    {
+      "source_id": "reggaeton_lalala",
+      "genre": "reggaeton",
+      "audio_duration_seconds": 197.926896,
+      "motion_final_timestamp_seconds": 182.359,
+      "motion_raw_rows": 18280,
+      "motion_nominal_rate_hz": 100.0,
+      "valid_intervals_seconds": [
+        [
+          0.0,
+          5.351
+        ],
+        [
+          5.353,
+          14.67
+        ],
+        [
+          14.672,
+          23.066
+        ],
+        [
+          27.433,
+          37.748
+        ],
+        [
+          37.75,
+          45.751
+        ],
+        [
+          45.753,
+          51.253
+        ],
+        [
+          51.254,
+          66.599
+        ],
+        [
+          70.604,
+          80.315
+        ],
+        [
+          84.32,
+          98.522
+        ],
+        [
+          98.526,
+          120.825
+        ],
+        [
+          124.829,
+          131.062
+        ],
+        [
+          131.063,
+          143.219
+        ],
+        [
+          147.223,
+          176.868
+        ],
+        [
+          176.869,
+          182.359
+        ]
+      ],
+      "generated_segments": 26,
+      "training_segments": 21,
+      "testing_segments": 5
+    },
+    {
+      "source_id": "rock_thunderstruck",
+      "genre": "rock",
+      "audio_duration_seconds": 292.931354,
+      "motion_final_timestamp_seconds": 181.041,
+      "motion_raw_rows": 5446,
+      "motion_nominal_rate_hz": 100.0,
+      "valid_intervals_seconds": [
+        [
+          0.0,
+          13.342
+        ],
+        [
+          13.345,
+          24.632
+        ],
+        [
+          36.648,
+          45.313
+        ]
+      ],
+      "generated_segments": 5,
+      "training_segments": 4,
+      "testing_segments": 1
+    },
+    {
+      "source_id": "rock_welcome_to_the_jungle",
+      "genre": "rock",
+      "audio_duration_seconds": 279.115479,
+      "motion_final_timestamp_seconds": 185.936,
+      "motion_raw_rows": 6281,
+      "motion_nominal_rate_hz": 100.0,
+      "valid_intervals_seconds": [
+        [
+          0.0,
+          9.398
+        ],
+        [
+          9.4,
+          20.86
+        ],
+        [
+          20.861,
+          28.866
+        ],
+        [
+          28.87,
+          37.076
+        ],
+        [
+          49.079,
+          59.306
+        ]
+      ],
+      "generated_segments": 7,
+      "training_segments": 6,
+      "testing_segments": 1
+    },
+    {
+      "source_id": "salsa_charanga_habanera",
+      "genre": "salsa",
+      "audio_duration_seconds": 289.053333,
+      "motion_final_timestamp_seconds": 203.621,
+      "motion_raw_rows": 16977,
+      "motion_nominal_rate_hz": 100.0,
+      "valid_intervals_seconds": [
+        [
+          5.344,
+          18.966
+        ],
+        [
+          21.024,
+          27.574
+        ],
+        [
+          50.548,
+          67.907
+        ],
+        [
+          71.908,
+          79.908
+        ],
+        [
+          79.912,
+          100.193
+        ],
+        [
+          100.196,
+          114.12
+        ],
+        [
+          122.126,
+          136.343
+        ],
+        [
+          165.006,
+          175.072
+        ],
+        [
+          183.077,
+          193.157
+        ]
+      ],
+      "generated_segments": 19,
+      "training_segments": 15,
+      "testing_segments": 4
+    },
+    {
+      "source_id": "salsa_me_hace_dano_verte",
+      "genre": "salsa",
+      "audio_duration_seconds": 298.004917,
+      "motion_final_timestamp_seconds": 281.123,
+      "motion_raw_rows": 28080,
+      "motion_nominal_rate_hz": 100.0,
+      "valid_intervals_seconds": [
+        [
+          0.0,
+          5.332
+        ],
+        [
+          5.333,
+          18.535
+        ],
+        [
+          26.533,
+          35.205
+        ],
+        [
+          40.555,
+          46.764
+        ],
+        [
+          46.769,
+          54.754
+        ],
+        [
+          54.755,
+          64.376
+        ],
+        [
+          64.378,
+          82.128
+        ],
+        [
+          90.133,
+          99.92
+        ],
+        [
+          99.921,
+          108.021
+        ],
+        [
+          111.506,
+          127.716
+        ],
+        [
+          139.711,
+          148.383
+        ],
+        [
+          151.397,
+          157.98
+        ],
+        [
+          157.981,
+          165.987
+        ],
+        [
+          169.984,
+          183.355
+        ],
+        [
+          183.356,
+          191.609
+        ],
+        [
+          199.617,
+          225.784
+        ],
+        [
+          225.788,
+          234.447
+        ],
+        [
+          240.749,
+          247.924
+        ],
+        [
+          247.929,
+          253.777
+        ],
+        [
+          258.137,
+          278.157
+        ]
+      ],
+      "generated_segments": 33,
+      "training_segments": 26,
+      "testing_segments": 7
+    }
+  ],
+  "totals": {
+    "source_pairs": 6,
+    "paired_segments": 110,
+    "audio_files": 110,
+    "motion_files": 110
+  },
+  "validated_label_counts": {
+    "reggaeton": 46,
+    "rock": 12,
+    "salsa": 52
+  }
+}

@@ -1,0 +1,1435 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s001.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s001",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "0.056"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s002.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s002",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "6.788"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s003.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s003",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "11.788"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s004.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s004",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "25.985"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s005.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s005",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "38.980"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s006.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s006",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "43.980"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s007.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s007",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "48.980"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s008.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s008",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "71.342"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s009.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s009",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "81.679"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s010.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s010",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "92.275"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s011.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s011",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "97.275"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s012.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s012",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "102.275"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s013.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s013",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "116.379"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s014.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s014",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "121.379"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s015.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s015",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "128.109"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s016.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s016",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "133.109"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s017.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s017",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "138.109"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s018.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s018",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "151.620"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s019.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s019",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "161.231"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_dakiti_s020.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_dakiti_s020",
+        "source_id": "reggaeton_dakiti",
+        "start_seconds": "166.231"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s001.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s001",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "0.165"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s002.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s002",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "7.709"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s003.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s003",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "17.552"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s004.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s004",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "27.684"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s005.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s005",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "32.684"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s006.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s006",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "38.078"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s007.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s007",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "46.018"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s008.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s008",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "51.438"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s009.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s009",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "56.438"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s010.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s010",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "61.438"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s011.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s011",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "71.300"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s012.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s012",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "87.788"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s013.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s013",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "92.788"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s014.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s014",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "98.890"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s015.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s015",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "103.890"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s016.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s016",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "108.890"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s017.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s017",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "113.890"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s018.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s018",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "126.043"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s019.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s019",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "131.912"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s020.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s020",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "136.912"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s021.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s021",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "149.682"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s022.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s022",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "154.682"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s023.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s023",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "159.682"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s024.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s024",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "164.682"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s025.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s025",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "169.682"
+      }
+    },
+    {
+      "path": "acelerometro/reggaeton/reggaeton_lalala_s026.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "reggaeton"
+      },
+      "metadata": {
+        "segment_id": "reggaeton_lalala_s026",
+        "source_id": "reggaeton_lalala",
+        "start_seconds": "177.354"
+      }
+    },
+    {
+      "path": "acelerometro/rock/rock_thunderstruck_s001.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "rock"
+      },
+      "metadata": {
+        "segment_id": "rock_thunderstruck_s001",
+        "source_id": "rock_thunderstruck",
+        "start_seconds": "2.785"
+      }
+    },
+    {
+      "path": "acelerometro/rock/rock_thunderstruck_s002.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "rock"
+      },
+      "metadata": {
+        "segment_id": "rock_thunderstruck_s002",
+        "source_id": "rock_thunderstruck",
+        "start_seconds": "7.785"
+      }
+    },
+    {
+      "path": "acelerometro/rock/rock_thunderstruck_s003.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "rock"
+      },
+      "metadata": {
+        "segment_id": "rock_thunderstruck_s003",
+        "source_id": "rock_thunderstruck",
+        "start_seconds": "14.020"
+      }
+    },
+    {
+      "path": "acelerometro/rock/rock_thunderstruck_s004.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "rock"
+      },
+      "metadata": {
+        "segment_id": "rock_thunderstruck_s004",
+        "source_id": "rock_thunderstruck",
+        "start_seconds": "19.020"
+      }
+    },
+    {
+      "path": "acelerometro/rock/rock_thunderstruck_s005.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "rock"
+      },
+      "metadata": {
+        "segment_id": "rock_thunderstruck_s005",
+        "source_id": "rock_thunderstruck",
+        "start_seconds": "37.811"
+      }
+    },
+    {
+      "path": "acelerometro/rock/rock_welcome_to_the_jungle_s001.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "rock"
+      },
+      "metadata": {
+        "segment_id": "rock_welcome_to_the_jungle_s001",
+        "source_id": "rock_welcome_to_the_jungle",
+        "start_seconds": "3.938"
+      }
+    },
+    {
+      "path": "acelerometro/rock/rock_welcome_to_the_jungle_s002.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "rock"
+      },
+      "metadata": {
+        "segment_id": "rock_welcome_to_the_jungle_s002",
+        "source_id": "rock_welcome_to_the_jungle",
+        "start_seconds": "9.726"
+      }
+    },
+    {
+      "path": "acelerometro/rock/rock_welcome_to_the_jungle_s003.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "rock"
+      },
+      "metadata": {
+        "segment_id": "rock_welcome_to_the_jungle_s003",
+        "source_id": "rock_welcome_to_the_jungle",
+        "start_seconds": "14.726"
+      }
+    },
+    {
+      "path": "acelerometro/rock/rock_welcome_to_the_jungle_s004.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "rock"
+      },
+      "metadata": {
+        "segment_id": "rock_welcome_to_the_jungle_s004",
+        "source_id": "rock_welcome_to_the_jungle",
+        "start_seconds": "21.929"
+      }
+    },
+    {
+      "path": "acelerometro/rock/rock_welcome_to_the_jungle_s005.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "rock"
+      },
+      "metadata": {
+        "segment_id": "rock_welcome_to_the_jungle_s005",
+        "source_id": "rock_welcome_to_the_jungle",
+        "start_seconds": "29.928"
+      }
+    },
+    {
+      "path": "acelerometro/rock/rock_welcome_to_the_jungle_s006.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "rock"
+      },
+      "metadata": {
+        "segment_id": "rock_welcome_to_the_jungle_s006",
+        "source_id": "rock_welcome_to_the_jungle",
+        "start_seconds": "49.140"
+      }
+    },
+    {
+      "path": "acelerometro/rock/rock_welcome_to_the_jungle_s007.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "rock"
+      },
+      "metadata": {
+        "segment_id": "rock_welcome_to_the_jungle_s007",
+        "source_id": "rock_welcome_to_the_jungle",
+        "start_seconds": "54.140"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s001.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s001",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "7.509"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s002.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s002",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "12.509"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s003.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s003",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "21.783"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s004.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s004",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "51.306"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s005.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s005",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "56.306"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s006.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s006",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "61.306"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s007.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s007",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "74.128"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s008.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s008",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "80.131"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s009.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s009",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "85.131"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s010.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s010",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "90.131"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s011.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s011",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "95.131"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s012.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s012",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "100.467"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s013.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s013",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "105.467"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s014.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s014",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "124.702"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s015.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s015",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "129.702"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s016.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s016",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "165.016"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s017.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s017",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "170.016"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s018.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s018",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "183.117"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_charanga_habanera_s019.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_charanga_habanera_s019",
+        "source_id": "salsa_charanga_habanera",
+        "start_seconds": "188.117"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s001.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s001",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "0.102"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s002.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s002",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "5.488"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s003.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s003",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "10.488"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s004.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s004",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "29.830"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s005.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s005",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "41.651"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s006.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s006",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "47.179"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s007.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s007",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "56.452"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s008.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s008",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "66.079"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s009.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s009",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "71.079"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s010.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s010",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "76.079"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s011.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s011",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "91.961"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s012.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s012",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "100.571"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s013.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s013",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "112.702"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s014.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s014",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "117.702"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s015.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s015",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "122.702"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s016.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s016",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "143.203"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s017.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s017",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "152.214"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s018.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s018",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "160.155"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s019.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s019",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "171.710"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s020.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s020",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "176.710"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s021.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s021",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "185.511"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s022.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s022",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "200.361"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s023.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s023",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "205.361"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s024.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s024",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "210.361"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s025.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s025",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "215.361"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s026.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s026",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "220.361"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s027.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s027",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "227.888"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s028.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s028",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "241.785"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s029.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s029",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "248.192"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s030.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s030",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "258.140"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s031.csv",
+      "category": "testing",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s031",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "263.140"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s032.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s032",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "268.140"
+      }
+    },
+    {
+      "path": "acelerometro/salsa/salsa_me_hace_dano_verte_s033.csv",
+      "category": "training",
+      "label": {
+        "type": "label",
+        "label": "salsa"
+      },
+      "metadata": {
+        "segment_id": "salsa_me_hace_dano_verte_s033",
+        "source_id": "salsa_me_hace_dano_verte",
+        "start_seconds": "273.140"
+      }
+    }
+  ]
+}

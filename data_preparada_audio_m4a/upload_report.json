@@ -1,0 +1,32 @@
+{
+  "uploaded_at_utc": "2026-08-13T22:42:32Z",
+  "operation": "replace_all_project_samples",
+  "modality": "audio",
+  "project": {
+    "id": 1083774,
+    "name": "Carlos Adrian Alarcon Delgado / ritmoedge-audio",
+    "url": "https://studio.edgeimpulse.com/studio/1083774",
+    "labeling_method": "single_label"
+  },
+  "replaced_remote_samples": 110,
+  "uploader_version": "1.39.2",
+  "labels_file": "data_preparada_audio_m4a/audio.labels",
+  "uploaded": 247,
+  "failed": 0,
+  "remote_validation": {
+    "total_count": 247,
+    "unique_filenames": 247,
+    "unlabeled_count": 0,
+    "frequency_hz": 44100,
+    "duration_ms": 5000
+  },
+  "categories": {
+    "training": 199,
+    "testing": 48
+  },
+  "labels": {
+    "reggaeton": 72,
+    "rock": 93,
+    "salsa": 82
+  }
+}

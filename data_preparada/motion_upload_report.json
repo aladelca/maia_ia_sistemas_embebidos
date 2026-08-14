@@ -1,0 +1,35 @@
+{
+  "uploaded_at_utc": "2026-08-10T01:13:30Z",
+  "modality": "motion",
+  "project": {
+    "id": 1083779,
+    "name": "Carlos Adrian Alarcon Delgado / ritmoedge-motion",
+    "url": "https://studio.edgeimpulse.com/studio/1083779",
+    "labeling_method": "single_label"
+  },
+  "uploader_version": "1.39.2",
+  "labels_file": "data_preparada/motion.labels",
+  "uploaded": 110,
+  "failed": 0,
+  "remote_validation": {
+    "total_count": 110,
+    "unlabeled_count": 0,
+    "frequency_hz": 100,
+    "duration_ms": 5000,
+    "values_per_sample": 500,
+    "sensors": [
+      "accX",
+      "accY",
+      "accZ"
+    ]
+  },
+  "categories": {
+    "training": 88,
+    "testing": 22
+  },
+  "labels": {
+    "reggaeton": 46,
+    "rock": 12,
+    "salsa": 52
+  }
+}

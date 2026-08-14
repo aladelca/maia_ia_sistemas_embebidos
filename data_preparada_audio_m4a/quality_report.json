@@ -1,0 +1,98 @@
+{
+  "configuration": {
+    "input_dir": "data",
+    "output_dir": "data_preparada_audio_m4a",
+    "segment_duration_seconds": 5.0,
+    "random_seed": 42,
+    "test_fraction": 0.2,
+    "audio_sample_rate_hz": 44100
+  },
+  "sources": [
+    {
+      "source_id": "reggaeton_daikiti_recorded",
+      "genre": "reggaeton",
+      "source_m4a": "data/reggaeton/daikiti_recorded.m4a",
+      "source_duration_seconds": 180.458667,
+      "converted_duration_seconds": 180.414671,
+      "segments": 36,
+      "training": 29,
+      "testing": 7,
+      "unused_seconds": 0.414671
+    },
+    {
+      "source_id": "reggaeton_lalala_recorded",
+      "genre": "reggaeton",
+      "source_m4a": "data/reggaeton/lalala_recorded.m4a",
+      "source_duration_seconds": 182.592,
+      "converted_duration_seconds": 182.548005,
+      "segments": 36,
+      "training": 29,
+      "testing": 7,
+      "unused_seconds": 2.548005
+    },
+    {
+      "source_id": "rock_thunderstruck_recorded",
+      "genre": "rock",
+      "source_m4a": "data/rock/thunderstruck_recorded.m4a",
+      "source_duration_seconds": 235.157333,
+      "converted_duration_seconds": 235.113333,
+      "segments": 47,
+      "training": 38,
+      "testing": 9,
+      "unused_seconds": 0.113333
+    },
+    {
+      "source_id": "rock_welcome_to_the_jungle_recorded",
+      "genre": "rock",
+      "source_m4a": "data/rock/welcome_to_the_jungle_recorded.m4a",
+      "source_duration_seconds": 230.634667,
+      "converted_duration_seconds": 230.59068,
+      "segments": 46,
+      "training": 37,
+      "testing": 9,
+      "unused_seconds": 0.59068
+    },
+    {
+      "source_id": "salsa_charanga_habanera_recorded",
+      "genre": "salsa",
+      "source_m4a": "data/salsa/charanga_habanera_recorded.m4a",
+      "source_duration_seconds": 181.226667,
+      "converted_duration_seconds": 181.182653,
+      "segments": 36,
+      "training": 29,
+      "testing": 7,
+      "unused_seconds": 1.182653
+    },
+    {
+      "source_id": "salsa_me_hace_dano_verte_recorded",
+      "genre": "salsa",
+      "source_m4a": "data/salsa/me_hace_daño_verte_recorded.m4a",
+      "source_duration_seconds": 234.986667,
+      "converted_duration_seconds": 234.942653,
+      "segments": 46,
+      "training": 37,
+      "testing": 9,
+      "unused_seconds": 4.942653
+    }
+  ],
+  "validation": {
+    "total_segments": 247,
+    "labels": {
+      "reggaeton": 72,
+      "rock": 93,
+      "salsa": 82
+    },
+    "splits": {
+      "testing": 48,
+      "training": 199
+    },
+    "sources": {
+      "reggaeton_daikiti_recorded": 36,
+      "reggaeton_lalala_recorded": 36,
+      "rock_thunderstruck_recorded": 47,
+      "rock_welcome_to_the_jungle_recorded": 46,
+      "salsa_charanga_habanera_recorded": 36,
+      "salsa_me_hace_dano_verte_recorded": 46
+    }
+  }
+}
