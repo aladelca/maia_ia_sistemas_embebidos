@@ -1,0 +1,8 @@
+{
+  "input_dir": "data",
+  "output_dir": "data_preparada_audio_m4a",
+  "segment_duration_seconds": 5.0,
+  "random_seed": 42,
+  "test_fraction": 0.2,
+  "audio_sample_rate_hz": 44100
+}

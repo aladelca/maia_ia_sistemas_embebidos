@@ -1,0 +1,13 @@
+{
+  "input_dir": "data",
+  "output_dir": "data_preparada",
+  "segment_duration_seconds": 5.0,
+  "segments_per_song": "all",
+  "random_seed": 42,
+  "sampling_strategy": "random_non_overlapping",
+  "test_fraction": 0.2,
+  "audio_sample_rate_hz": 44100,
+  "motion_sample_rate_hz": 100,
+  "valid_dt_min_seconds": 0.005,
+  "valid_dt_max_seconds": 0.03
+}
