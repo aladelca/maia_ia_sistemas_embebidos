@@ -1,0 +1,99 @@
+\documentclass[9pt,a4paper,landscape]{article}
+\usepackage[margin=0.42cm]{geometry}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{ragged2e}
+\usepackage{hyperref}
+
+\setmainfont{Arial}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{2.2pt}
+\renewcommand{\arraystretch}{0.92}
+
+\definecolor{navy}{HTML}{17324D}
+\definecolor{teal}{HTML}{087E8B}
+\definecolor{lightteal}{HTML}{E8F5F4}
+\definecolor{lightblue}{HTML}{EAF3F8}
+\definecolor{stripe}{HTML}{F4F8FA}
+\definecolor{text}{HTML}{17242E}
+\definecolor{muted}{HTML}{587080}
+\color{text}
+
+\newcommand{\sectionbar}[2]{%
+  \vspace{1.4pt}%
+  \noindent\colorbox{navy}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+    \color{white}\bfseries\fontsize{9.6}{10.3}\selectfont #1. #2}}%
+  \vspace{1.2pt}%
+}
+
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{C}[1]{>{\Centering\arraybackslash}p{#1}}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+
+\begin{document}
+\fontsize{8.7}{9.35}\selectfont
+
+\begin{center}
+  {\bfseries\color{navy}\fontsize{15.5}{16.0}\selectfont RITMOEDGE · RECONOCIMIENTO DE GÉNERO MUSICAL EN EL BORDE}\\[-1pt]
+  {\fontsize{8.4}{8.9}\selectfont
+  Integrantes: \rule{5.4cm}{0.25pt}\hspace{0.35cm}|
+  iPhone + Edge Impulse\hspace{0.35cm}|
+  \textcolor{teal}{\textbf{3 clases}}\hspace{0.35cm}|
+  Base inicial: 110 muestras/modalidad (88 train, 22 test)}
+\end{center}
+\vspace{-4pt}
+
+\begin{center}
+  \includegraphics[width=0.985\textwidth,height=3.05cm,keepaspectratio]{ritmoedge-arquitectura.png}
+\end{center}
+\vspace{-6pt}
+
+\begin{minipage}[t]{0.405\textwidth}
+\sectionbar{1}{Caracterización, arquitectura y alternativas}
+\textbf{Arquitectura híbrida:} segmentación, DSP, entrenamiento y versionamiento en Edge Impulse Studio (cloud); inferencia INT8 local en el iPhone (Edge/Endpoint) mediante ventanas deslizantes. \textbf{Ventajas:} baja latencia, privacidad, poco tráfico y operación sin conexión. \textbf{Desventajas:} batería/RAM limitadas, actualización y variación por micrófono, frecuencia, posición y persona. Alternativas: cloud (más capacidad, pero mayor latencia/tráfico/privacidad) o gateway local. Comparar accuracy/macro-F1, latencia, RAM/Flash, energía y MB transmitidos.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.585\textwidth}
+\sectionbar{2}{Reconocimiento continuo: resultados, métricas y protocolo}
+\textbf{El continuo no igualó al segmentado.} Audio A2: 99.1\% y F1=.99 en test, pero 18/36 ventanas (50\%) en móvil: rock 9/9, reggaetón 9/9 y salsa 0/18, con errores de alta confianza. Movimiento M3: 64.5\% y F1=.80 en test; en móvil rock/salsa fueron estables, reggaetón se confundió con salsa y hubo 17/25 aciertos entre predicciones $\geq$.60 (68\%; cobertura 25/33). Causas: ruido/canal, orientación/transiciones, móvil a 16 kHz y 62.5 Hz frente a entrenamiento a 44.1 kHz y 100 Hz, y split optimista: fragmentos de una misma canción aparecen en train y test. \textbf{Protocolo propuesto:} 3 repeticiones aleatorias de 20--30 s/género/modalidad; posición y volumen fijos; verdad-terreno temporal; inferencia cada .5 s; umbral .60; comparar salida cruda vs. voto/promedio de 5 ventanas. Reportar accuracy, macro-F1, precision/recall, cobertura, estabilidad, retardo hasta acierto y cambios falsos/min; separar canciones/sesiones completas entre train y test.
+\end{minipage}
+
+\sectionbar{3}{Iteraciones, hiperparámetros y selección}
+{\fontsize{7.0}{7.55}\selectfont
+\begin{tabularx}{\textwidth}{C{0.52cm} L{2.45cm} L{3.25cm} L{2.15cm} C{2.25cm} L{2.60cm} Y}
+\rowcolor{teal}
+\color{white}\textbf{ID} & \color{white}\textbf{Ventana · DSP} & \color{white}\textbf{Red / cambio} &
+\color{white}\textbf{Entrenamiento} & \color{white}\textbf{Val. / Test / F1} &
+\color{white}\textbf{Lat.; RAM; Flash} & \color{white}\textbf{Justificación / hallazgo} \\
+\rowcolor{stripe}
+A1 & 1s/.5s; MFE40, FFT512, 44.1k & CNN 8--16; dropout .25 & 100 ep; LR .005 & 98.6 / 97.5 / .98 & 335ms; 24.5K; 31.8K & Base: MFE conserva energía espectral musical. \\
+\rowcolor{lightteal}
+\textbf{A2*} & Igual A1 & CNN 16--32--64; dropout .25/.25/.30 & 100 ep; LR .003; B32 & \textbf{99.4 / 99.1 / .99} & 335ms; 24.5K; 42.9K & Más capacidad y menor LR: mejor audio. \\
+\rowcolor{stripe}
+A3 & 1s/.5s; MFE40, FFT256, 16k & MobileNetV1 0.1 preentrenada & 50 ep; LR .001; B32 & 61.0 / 37.0 / .65 & 499ms; 36.5K; 109.8K & Transferencia no se adaptó y aumentó el costo. \\
+A4 & 1s/.5s; MFCC13, FFT512 & CNN 8--16; dropout .25 & 100 ep; LR .005; B32 & 93.0 / 87.0 / .90 & \textbf{5ms; 5.1K; 31.2K} & MFCC comprime y acelera, con pérdida de accuracy. \\
+\rowcolor{stripe}
+M1 & 2s/.5s; Spectral, FFT16 & DNN 20--10 & 50 ep; LR .0005; B32; pesos & 63.7 / 55.8 / .66 & 1ms; 1.4K; 15.1K & Base espectral para periodicidad del baile. \\
+M2 & 3s/.5s; Spectral, FFT16 & DNN 20--10 & Igual M1 & \textbf{79.5} / 60.0 / .75 & 1ms; 1.4K; 15.1K & Más contexto: máxima validación motion. \\
+\rowcolor{lightteal}
+\textbf{M3*} & 3s/.5s; Spectral, FFT16 & DNN 32--16--8 & Igual M1 & 77.3 / \textbf{64.5 / .80} & 1ms; 1.6K; 16.2K & Mejor test/F1; costo mínimo adicional. \\
+\end{tabularx}}
+\vspace{1pt}
+{\fontsize{7.8}{8.35}\selectfont
+\textbf{* Seleccionado para móvil.} A2 también gana en validación. En movimiento M2 tiene mayor validación (79.5\%), pero M3 se selecciona por mejor test/F1 (64.5\%/.80). Mayor complejidad y buen test segmentado no garantizan generalización continua.}
+
+\sectionbar{4}{¿Tiene sentido integrar ambos sensores?}
+\textbf{Sí, si están sincronizados y aportan evidencia complementaria.} Se recomienda \textbf{fusión tardía}: calibrar y combinar probabilidades $p=w_a p_{audio}+w_m p_{movimiento}$, ponderar el sensor más confiable y rechazar cuando discrepan/no superan el umbral. Requiere ventanas alineadas, unidades/frecuencias normalizadas y manejo de modalidad faltante. Comparar audio solo, movimiento solo y fusión sobre los mismos intervalos mediante macro-F1, estabilidad, latencia, RAM y energía. La fusión temprana (dos ramas DSP/embedding concatenadas) puede aprender interacciones, pero exige más datos sincronizados, memoria y control de sobreajuste.
+
+\vfill
+\begin{center}
+{\color{muted}\fontsize{7.0}{7.4}\selectfont Edge Impulse: ritmoedge-audio \#1083774 · ritmoedge-motion \#1083779 · Resultados INT8 · 14-08-2026}
+\end{center}
+
+\end{document}
